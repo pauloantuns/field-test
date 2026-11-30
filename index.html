@@ -1,1 +1,122 @@
-
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0d1218">
+  <meta name="description" content="Biblioteca de apostilas didáticas ilustradas da Residência em Testes de Campo para Redes Móveis.">
+  <title>Biblioteca de apostilas | Residência em Testes de Campo</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0d1218;--panel:#131c25;--panel2:#192631;--ink:#ecf1f4;--muted:#a4b6c4;--stroke:#2b3c4b;--accent:#7fdbd2;--blue:#87b8ff;--tint:#162b30;--shadow:rgba(0,0,0,.18)}
+    html[data-theme="light"]{color-scheme:light;--bg:#f6f8fa;--panel:#fff;--panel2:#edf2f6;--ink:#253342;--muted:#526575;--stroke:#d4dfe7;--accent:#08776d;--blue:#1768ba;--tint:#e6f5f2;--shadow:rgba(20,41,60,.07)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}button,input{font:inherit}a{color:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:4px}[hidden]{display:none!important}
+    .shell{max-width:1160px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
+    .top{border-bottom:1px solid var(--stroke);background:var(--panel)}.top-inner{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px}.brand{display:flex;align-items:center;gap:12px;min-width:0}.brand-mark{width:44px;height:44px;flex:none;border:1px solid var(--accent);border-radius:12px;display:grid;place-items:center;color:var(--accent);background:var(--tint)}.brand-mark svg{width:25px;height:25px}.brand-text{min-width:0}.brand-text strong{display:block;font-size:14px;line-height:1.3}.brand-text small{display:block;color:var(--muted);font-size:11px;margin-top:3px}.theme-button{display:flex;align-items:center;gap:8px;flex:none;border:1px solid var(--stroke);border-radius:10px;background:var(--panel2);color:var(--ink);padding:8px 12px;font-size:13px;font-weight:650}.theme-button:hover{border-color:var(--accent)}.theme-button svg{width:18px;height:18px;color:var(--accent)}
+    .hero{display:grid;grid-template-columns:minmax(0,1fr) 250px;align-items:center;gap:32px;padding:clamp(35px,6vw,72px) 0 38px;border-bottom:1px solid var(--stroke)}.eyebrow{margin:0 0 13px;color:var(--accent);text-transform:uppercase;font-size:11px;font-weight:800;letter-spacing:.16em}.hero h1{font-size:clamp(34px,5.3vw,61px);letter-spacing:-.045em;line-height:1.06;margin:0;max-width:750px}.hero h1 span{color:var(--accent)}.lead{max-width:640px;margin:20px 0 0;color:var(--muted);font-size:clamp(15px,2vw,17px);line-height:1.75}.features{display:flex;flex-wrap:wrap;gap:7px;margin:23px 0 0;padding:0;list-style:none}.features li{border:1px solid var(--stroke);background:var(--panel);border-radius:99px;padding:5px 11px;font-size:11px;color:var(--muted)}
+    .hero-art{width:100%;height:auto;color:var(--accent);opacity:.9}.hero-art .line{stroke:var(--stroke)}.hero-art .secondary{stroke:var(--blue)}.hero-art .surface{fill:var(--panel);stroke:var(--stroke)}.hero-art .highlight{fill:var(--tint);stroke:var(--accent)}
+    .library{padding:32px 0 52px}.library-bar{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:23px}.library-bar h2{font-size:24px;letter-spacing:-.025em;margin:0}.library-bar p{font-size:13px;color:var(--muted);margin:3px 0 0}.search{display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--stroke);border-radius:11px;padding:0 13px;width:min(100%,325px);min-height:46px}.search:focus-within{border-color:var(--accent)}.search svg{width:19px;height:19px;color:var(--accent);flex:none}.search input{width:100%;min-width:0;background:none;border:0;color:var(--ink);outline:0;font-size:14px;padding:10px 0}.search input:focus-visible{outline:none}.search input::placeholder{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.card{display:flex;flex-direction:column;position:relative;min-width:0;min-height:245px;background:var(--panel);border:1px solid var(--stroke);border-radius:16px;text-decoration:none;padding:19px 20px 17px;box-shadow:0 4px 15px var(--shadow);transition:transform .16s ease,border-color .16s ease,background .16s ease}.card:hover{transform:translateY(-3px);border-color:var(--accent);background:var(--panel2)}.card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:15px}.number{width:49px;height:49px;display:grid;place-items:center;border-radius:13px;background:var(--tint);border:1px solid var(--accent);color:var(--accent);font-weight:800;font-size:23px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}.category{font-size:10px;font-weight:720;letter-spacing:.045em;text-transform:uppercase;color:var(--blue);text-align:right}.card h3{font-size:19px;font-weight:760;letter-spacing:-.02em;line-height:1.28;margin:0 0 10px}.card p{font-size:13px;line-height:1.65;color:var(--muted);margin:0 0 17px}.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:12px;border-top:1px solid var(--stroke);color:var(--accent);font-size:12px;font-weight:750}.card-foot svg{width:19px;height:19px;flex:none}.card.pending{border-style:dashed;box-shadow:none}.card.pending:hover{transform:none;border-color:var(--stroke);background:var(--panel)}.card.pending .number{background:var(--panel2);border-color:var(--stroke);color:var(--muted)}.card.pending .category,.card.pending .card-foot{color:var(--muted)}.empty{padding:28px;background:var(--panel);border:1px solid var(--stroke);border-radius:12px;color:var(--muted)}
+    footer{border-top:1px solid var(--stroke);padding:24px 0 36px;color:var(--muted);font-size:12px}.footer-inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 24px}.footer-inner p{margin:0}.footer-inner strong{color:var(--ink);font-weight:650}
+    @media(max-width:880px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:minmax(0,1fr) 180px;gap:16px}}
+    @media(max-width:600px){.hero{grid-template-columns:1fr;gap:0;padding-top:36px;padding-bottom:30px}.hero-art{display:none}.grid{grid-template-columns:1fr;gap:12px}.card{min-height:0;padding:17px 18px 15px}.card-top{margin-bottom:12px}.number{width:43px;height:43px;font-size:21px}.card h3{font-size:18px}.card p{margin-bottom:13px}.library{padding-top:25px}.library-bar{gap:13px;align-items:start}.search{width:100%}.brand-text strong{font-size:13px}.theme-label{display:none}.theme-button{padding:10px}.brand-mark{width:38px;height:38px}.top-inner{min-height:62px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+  <script>try{const t=localStorage.getItem('residencia-biblioteca-tema');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="shell top-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v12M8 21h8M10 5a3 3 0 0 0 0 5M14 5a3 3 0 0 1 0 5M6 2a7 7 0 0 0 0 11M18 2a7 7 0 0 1 0 11"/><circle cx="12" cy="7.5" r="1" fill="currentColor"/></svg></div>
+        <div class="brand-text"><strong>Residência em Testes de Campo</strong><small>Redes móveis · Biblioteca de estudos</small></div>
+      </div>
+      <button type="button" class="theme-button" id="theme" aria-label="Ativar modo claro"><svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg><span class="theme-label" id="theme-label">Modo claro</span></button>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">Residência em Testes de Campo para Redes Móveis</p>
+        <h1 id="page-title">Biblioteca de <span>apostilas.</span></h1>
+        <p class="lead">Estude redes móveis ao longo de oito semanas: dos fundamentos dos testes de campo ao acesso à rede, à mobilidade, aos serviços de voz, às chamadas de emergência, à transferência de dados e à conectividade avançada, com análise de logs e investigação prática de falhas.</p>
+        <ul class="features" aria-label="Recursos da biblioteca"><li>Teoria ilustrada</li><li>Diagramas técnicos</li><li>Desafios comentados</li><li>Revisão e exercícios</li></ul>
+      </div>
+      <svg class="hero-art" viewBox="0 0 260 230" role="img" aria-label="Esquema estilizado de estação rádio base e dispositivos conectados">
+        <g fill="none" stroke-width="1.3"><circle class="line" cx="130" cy="100" r="40"/><circle class="line" cx="130" cy="100" r="70" stroke-dasharray="3 6"/><circle class="line" cx="130" cy="100" r="96"/><path class="line" d="M17 100h226M130 5v206M39 36l182 128M221 36 39 164" stroke-dasharray="4 6"/></g>
+        <g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m116 145 14-65 14 65m-35 0h42m-30-22h18m-15-18h12"/><circle cx="130" cy="75" r="4" fill="currentColor"/><path d="M119 63a15 15 0 0 0 0 24M141 63a15 15 0 0 1 0 24M109 53a29 29 0 0 0 0 44M151 53a29 29 0 0 1 0 44"/></g>
+        <g fill="none" stroke-width="1.5"><path class="secondary" d="M60 65 107 89M200 65l-47 24M68 177l39-41M192 177l-39-41" stroke-dasharray="4 4"/><rect class="surface" x="35" y="42" width="30" height="48" rx="6"/><rect class="highlight" x="40" y="48" width="20" height="32" rx="3"/><path stroke="currentColor" d="M47 84h6"/><rect class="surface" x="195" y="42" width="30" height="48" rx="6"/><rect class="highlight" x="200" y="48" width="20" height="32" rx="3"/><path stroke="currentColor" d="M207 84h6"/><rect class="surface" x="34" y="167" width="45" height="30" rx="6"/><path stroke="currentColor" d="M43 177h27M43 184h19"/><rect class="surface" x="181" y="167" width="45" height="30" rx="6"/><path stroke="currentColor" d="M190 177h27M190 184h19"/></g>
+        <g font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="currentColor" text-anchor="middle"><text x="50" y="36">UE</text><text x="210" y="36">UE</text><text x="130" y="160">RAN</text><text x="56" y="212">LTE</text><text x="203" y="212">5G NR</text></g>
+      </svg>
+    </section>
+    <section class="library" aria-labelledby="library-title">
+      <div class="library-bar">
+        <div><h2 id="library-title">Escolha uma semana</h2><p id="count" aria-live="polite">8 apostilas disponíveis</p></div>
+        <label class="search" for="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="search" placeholder="Buscar semana ou assunto..." aria-label="Buscar semana ou assunto" autocomplete="off"></label>
+      </div>
+      <div class="grid" id="weeks">
+        <a class="card" href="semana01/index.html" data-keywords="Introdução Field Test ANATEL GCF PTCRB DUT CDUT REF KPI logs homologação certificação" aria-label="Semana 01: Introdução ao Field Test">
+          <div class="card-top"><span class="number" aria-hidden="true">01</span><span class="category">Fundamentos</span></div>
+          <h3>Introdução ao Field Test</h3><p>Fundamentos dos testes de campo, homologação, certificação, planejamento de campanhas, KPIs e investigação de falhas.</p>
+          <div class="card-foot"><span>Abrir apostila</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
+        </a>
+        <a class="card" href="semana02/index.html" data-keywords="RACH NAS PLMN aquisição registro LTE NR 5G" aria-label="Semana 02: Aquisição de sistema e registro / Attach">
+          <div class="card-top"><span class="number" aria-hidden="true">02</span><span class="category">Acesso à rede</span></div>
+          <h3>Aquisição de sistema e registro / Attach</h3><p>Seleção de célula, MIB e SIB1, acesso aleatório, registro 5G SA e Attach LTE.</p>
+          <div class="card-foot"><span>Abrir apostila</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
+        </a>
+        <a class="card" href="semana03/index.html" data-keywords="A1 A2 A3 A4 A5 A6 B1 B2 T310 T311 measurement gap" aria-label="Semana 03: Reseleção, redirecionamento e handover">
+          <div class="card-top"><span class="number" aria-hidden="true">03</span><span class="category">Mobilidade</span></div>
+          <h3>Reseleção, redirecionamento e handover</h3><p>Critérios S e R, eventos de medição, mobilidade interfrequência, RLF e recuperação de conexão.</p>
+          <div class="card-foot"><span>Abrir apostila</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
+        </a>
+        <a class="card" href="semana04/index.html" data-keywords="IMS SIP SDP VoLTE VoNR MO MT CS RTP RTCP QoS" aria-label="Semana 04: Registro IMS e serviços de voz sobre IP e CS">
+          <div class="card-top"><span class="number" aria-hidden="true">04</span><span class="category">Serviços de voz</span></div>
+          <h3>Registro IMS e serviços de voz sobre IP e CS</h3><p>SIP, SDP, autenticação, VoLTE, VoNR, codecs AMR e EVS, RTP e chamadas por circuito.</p>
+          <div class="card-foot"><span>Abrir apostila</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
+        </a>
+        <a class="card" href="semana05/index.html" data-keywords="EPS fallback CSFB SRVCC N26 TAU ESM RLF 2G 3G 4G 5G" aria-label="Semana 05: EPS Fallback, CSFB e SRVCC">
+          <div class="card-top"><span class="number" aria-hidden="true">05</span><span class="category">Interoperabilidade</span></div>
+          <h3>EPS Fallback, CSFB e SRVCC</h3><p>Transição entre tecnologias para estabelecer e manter chamadas, bearers de voz e continuidade de serviço.</p>
+          <div class="card-foot"><span>Abrir apostila</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
+        </a>
+        <a class="card" href="semana06/index.html" data-keywords="Emergency Services Fallback NAS IMS VoNR VoLTE CSFB causa 90" aria-label="Semana 06: Chamadas de emergência em redes móveis">
+          <div class="card-top"><span class="number" aria-hidden="true">06</span><span class="category">Emergência</span></div>
+          <h3>Chamadas de emergência em redes móveis</h3><p>Fluxos de emergência em 5G, LTE e redes legadas, seleção de PLMN e investigação de atrasos.</p>
+          <div class="card-foot"><span>Abrir apostila</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
+        </a>
+        <a class="card" href="semana07/index.html" data-keywords="PDSCH PUSCH DL UL TBS MCS BLER PRB RLC MAC 5G" aria-label="Semana 07: Transferência de dados em downlink e uplink">
+          <div class="card-top"><span class="number" aria-hidden="true">07</span><span class="category">Dados e desempenho</span></div>
+          <h3>Transferência de dados em downlink e uplink</h3><p>PDU Session, CORESET, CSI, MIMO, scheduling, HARQ, throughput e análise de KPIs.</p>
+          <div class="card-foot"><span>Abrir apostila</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
+        </a>
+        <a class="card" href="semana08/index.html" data-keywords="CA ENDC EN-DC NSA SCG MCG BSR PDCP RLC" aria-label="Semana 08: Carrier Aggregation e EN-DC">
+          <div class="card-top"><span class="number" aria-hidden="true">08</span><span class="category">Conectividade avançada</span></div>
+          <h3>Carrier Aggregation e EN-DC</h3><p>Agregação de portadoras, conectividade dupla LTE–NR, divisão de dados e diagnóstico de desempenho.</p>
+          <div class="card-foot"><span>Abrir apostila</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></div>
+        </a>
+      </div>
+      <p class="empty" id="empty" hidden>Nenhuma semana encontrada. Experimente outro assunto ou número.</p>
+      <noscript><p>Os links funcionam normalmente sem JavaScript. A busca e a troca de tema precisam de JavaScript habilitado.</p></noscript>
+    </section>
+  </main>
+  <footer><div class="shell footer-inner"><p><strong>Residência em Testes de Campo para Redes Móveis</strong></p><p>Biblioteca de estudo individual · Apostilas didáticas ilustradas</p></div></footer>
+  <script>
+    (()=>{
+      const root=document.documentElement, button=document.getElementById('theme'), label=document.getElementById('theme-label'), icon=document.getElementById('theme-icon');
+      const syncTheme=()=>{
+        const dark=root.dataset.theme==='dark', action=dark?'Modo claro':'Modo escuro';
+        label.textContent=action;button.setAttribute('aria-label','Ativar '+action.toLowerCase());button.title=action;
+        icon.innerHTML=dark?'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/>':'<path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/>';
+        document.querySelector('meta[name="theme-color"]').content=dark?'#0d1218':'#f6f8fa';
+      };
+      syncTheme();button.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('residencia-biblioteca-tema',root.dataset.theme)}catch(e){}syncTheme()});
+      const search=document.getElementById('search'),cards=[...document.querySelectorAll('.card')], count=document.getElementById('count'), empty=document.getElementById('empty');
+      const normalize=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+      const indexed=cards.map(card=>({card,text:normalize(card.getAttribute('aria-label')+' '+card.textContent+' '+card.dataset.keywords)}));
+      const update=()=>{const query=normalize(search.value.trim()),tokens=query.split(/\s+/).filter(Boolean);let total=0;for(const {card,text} of indexed){const match=tokens.every(t=>text.includes(t));card.hidden=!match;if(match)total++}empty.hidden=total!==0;count.textContent=query?`${total} ${total===1?'semana encontrada':'semanas encontradas'}`:'8 apostilas disponíveis';};
+      search.addEventListener('input',update);update();
+    })();
+  </script>
+</body>
+</html>
