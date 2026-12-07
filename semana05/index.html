@@ -1589,6 +1589,10 @@ Transport : TCP
 <blockquote class="callout">
 <p><strong>LIGAÇÃO COM O DESAFIO:</strong> o Polaris conclui o rádio LTE e chega a atender a chamada. Seu problema inicial é de correlação NAS (ESM), não de aquisição NR/LTE; mais tarde ele mede e relata o alvo GERAN, mas não recebe o comando SRVCC. Isso exige dois diagnósticos em camadas e momentos diferentes.</p>
 </blockquote>
+<blockquote class="callout">
+<p><strong>Conexão com a apostila do curso · três momentos diferentes da voz.</strong> O material-base apresenta CSFB, VoLTE e SRVCC como respostas a necessidades distintas. O CSFB leva o aparelho a uma rede com domínio de circuitos para iniciar a chamada; VoLTE mantém voz IP via IMS no LTE; SRVCC busca preservar uma chamada já ativa durante a mudança de acesso. No 5G, o EPS Fallback amplia essa história ao conduzir o aparelho do NR para LTE antes da voz IMS. Ao diagnosticar, identifique se a chamada ainda vai começar ou se a rede precisa preservar mídia já estabelecida.</p>
+<p><small>Fonte de aprofundamento: <a href="../apostilas/fundamentos-arquiteturas-redes-celulares.pdf">Fundamentos e Arquiteturas de Redes Celulares</a>, Módulo 3, serviços de voz LTE, pp. 247–260. A comparação com EPS Fallback é desenvolvida nesta apostila semanal.</small></p>
+</blockquote>
 <h1 id="sec-005" tabindex="-1">Capítulo 2 — CS Fallback: como completar uma ligação quando o LTE não fornece voz IP</h1>
 <p><strong>Base da aula: slides 6–18 e figura complementar CSFB.png.</strong> Para compreender o CSFB, imagine que o telefone está registrado em LTE para dados, mas a voz daquele usuário será atendida pelo núcleo CS. Como a rede legada poderá localizá-lo se ele não está ouvindo o paging do GSM ou UMTS?</p>
 <h2 id="sec-006" tabindex="-1">2.1 · Arquitetura, SGs e registro combinado</h2>

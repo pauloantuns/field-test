@@ -525,6 +525,10 @@ calc : buffer - grants(CC0) - grants(CC1) Na primeira amostra DUT, o esperado é
 <blockquote class="callout">
 <p><strong>Ligação com o desafio:</strong> a SCell n1 do Zenith está ativa durante a iteração de UL, mas o throughput é baixo. Vamos investigar a fila MAC e os grants. No DL, o NR entrega muitos TBs corretamente, mas o PDCP não entrega grande parte dos dados, mesmo antes de o SCG ser liberado. Os dois sintomas exigem investigação em níveis diferentes.</p>
 </blockquote>
+<blockquote class="callout">
+<p><strong>Conexão com a apostila do curso · espectro agregado não é throughput garantido.</strong> A Carrier Aggregation combina portadoras componentes para ampliar os recursos de frequência disponíveis ao UE. O DSS permite compartilhar parte do espectro entre LTE e NR, enquanto FR1 e FR2 identificam faixas distintas do 5G. A largura de banda nominal é apenas uma parte da capacidade: a combinação suportada pelo dispositivo, a qualidade do canal, a eficiência espectral e o escalonamento determinam quanto tráfego efetivamente passa. Por isso, registre quais portadoras estão configuradas e ativas, e depois confirme sua utilização nos grants e nos contadores.</p>
+<p><small>Fonte de aprofundamento: <a href="../apostilas/fundamentos-arquiteturas-redes-celulares.pdf">Fundamentos e Arquiteturas de Redes Celulares</a>, Módulo 2, bandas FR1/FR2, CA e DSS, pp. 25–34; Módulo 3, NG-RAN, NSA e EN-DC, pp. 262–280.</small></p>
+</blockquote>
 <h1 id="sec-014" tabindex="-1">Capítulo 3 — Carrier Aggregation: capacidade, medições e configuração</h1>
 <p><em>Base: slides 18–29.</em></p>
 <h2 id="sec-015" tabindex="-1">3.1 LTE CA: como uma PCell ganha companheiras</h2>
